@@ -1,4 +1,4 @@
-The Math Sprint will take place in a private room at Seasons 52 (789 W Harbor Dr #134), a restaurant located across the street from the Hyatt Hotel where the CSUN conference is taking place. The event will commence on Tuesday, February 28th, with breakfast at Seasons 52 at 8:30 AM in the Carneros Room and will end with a group dinner on the patio, scheduled to start at 6:00 PM.
+The Math Sprint will take place in a private room at Seasons 52 (789 W Harbor Dr #134), a restaurant located across the street from the Hyatt Hotel where the CSUN conference is taking place. The event will commence on Tuesday, February 28th, with breakfast at Seasons 52 at 8:30 AM in the Napa/Sonoma Rooms and will end with a group dinner on the patio, scheduled to start at 6:00 PM.
 
 Below is a rough schedule for the day, which will all take place at Seasons 52:
 
