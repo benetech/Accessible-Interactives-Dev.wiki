@@ -1,4 +1,4 @@
-The Interactive Code Sprint will take place at Seasons 52 (789 W Harbor Dr #134, San Diego), a restaurant located across the street from the Hyatt Hotel where the CSUN conference is taking place. The event will commence on Tuesday, February 28th, with breakfast at Seasons 52 at 8:30 AM in the Napa/Sonoma Rooms and will end with a group dinner scheduled to start around 6:00 PM.
+The Interactive Code Sprint will take place at Seasons 52 (789 W Harbor Dr #134, San Diego), a restaurant located across the street from the Hyatt Hotel where the CSUN conference is taking place. The event will commence on Tuesday, February 28th, with breakfast at Seasons 52 at 8:30 AM in the Napa/Sonoma Rooms and will wrap with a group dinner scheduled to start around 6:00 PM.
 
 Below is a rough schedule for the day, which will all take place at Seasons 52:
 
