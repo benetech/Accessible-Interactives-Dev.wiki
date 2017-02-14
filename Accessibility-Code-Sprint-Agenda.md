@@ -2,7 +2,7 @@ The Math Sprint will take place in a private room at Seasons 52 (789 W Harbor Dr
 
 Below is a rough schedule for the day, which will all take place at Seasons 52:
 
-* 8:20AM: Meet near Hyatt Concierge Desk (for those who'd like to walk over together, please email sueannm@benetech.org and amayaw@benetech.org)
+* 8:20AM: Meet near Hyatt Concierge Desk (for those who'd like to walk over together, please email charlesl@benetech.org)
 * 8:30-9:00 AM: Breakfast
 * 9:00-9:20 AM: Benetech Welcome Message / Introductions From Charles, Anh, and George
 * 9:20-9:30 AM: Macmillan Welcome Message from our cosponsors
