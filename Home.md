@@ -1,6 +1,6 @@
 Welcome to the Accessible-Interactives-Dev wiki!
 
-Here is the [[Accessibility Code Sprint Agenda]].
+Here is the Accessibility Code Sprint [[Agenda]].
 
 Here is the [[Google Hangouts]] for some of our remote participants.
 
