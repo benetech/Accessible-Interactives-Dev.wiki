@@ -1,63 +1,59 @@
 # Benetech
-* Charles LaPierre
-* Sue-Ann Ma
 * Amaya Webster
 * Anh Bui
-* George Kerscher
+* Charles LaPierre
 * David Murphy
+* Deanna McCusker
+* George Kerscher
 * Jason Schwab
 * Paul Anderson
-* Deanna McCusker
+* Sue-Ann Ma
 
-# Macmillan
-* Rachel Comerford
-* Kelly Lancaster
-* Jeff Printy
-* Laura Wind
-* Lou Capezzoli
+# DAISY
+* Marisa Demeglio
 
 # ETS
-* Mark Hakkinen
 * Jason White
 * Jennifer Grant (Remote)
-
-# Open Stax
-* Ross Reedstrom
-* Phil Schatz 
-* Kathi Fletcher
-
-# PhET
-* Jesse Greenberg
-* Taliesin Smith (Remote)
+* Mark Hakkinen
 
 # IDRC
 * Jonathan Hung (Remote)
 * Justin Obara (Remote)
 
-# University of Colorado, Boulder
-* Daren Guinness
-* Annika Muehlbradt 
+# Independents
+* Doug Schepers 
+* Neil Soiffer 
 
-# Prime Access Consulting
-* Sina Bahram
+# Macmillan
+* Jeff Printy
+* Kelly Lancaster
+* Laura Wind
+* Lou Capezzoli
+* Rachel Comerford
 
 # MathJax, Univ. of Birmingham, Progressive Accessibility Solutions
 * Volker Sorge 
 
-# Waisman Center, Univ. of Wisconsin, Madison
-* Ender Tekin 
-
-# Univ. of Colorado, Boulder
-* Derek Riemer
-
-# DAISY
-* Marisa Demeglio
-
 # Microsoft 
 * Murry Sargent
 
-# Independents
-* Neil Soiffer 
-* Doug Schepers 
+# Openstax
+* Kathi Fletcher
+* Phil Schatz 
+* Ross Reedstrom
 
+# PhET
+* Jesse Greenberg
+* Taliesin Smith (Remote)
 
+# Prime Access Consulting
+* Sina Bahram
+
+# Univ. of Colorado, Boulder
+* Annika Muehlbradt 
+* Daren Guinness
+* Derek Riemer
+
+# Waisman Center, Univ. of Wisconsin, Madison
+* Ender Tekin 
