@@ -6,7 +6,6 @@ https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaRelease
 We have arranged a few Google Hangout sessions to allow remote participants to join us. Email [Amaya](mailto:amayaw@benetech.org) if you would like to be assigned to a specific hangout group.
 
 Additionally, we would like to request that each remote group to share their project with us prior to the event, monitor groups members independently, and select a representative to share-out during the demo session (5-6PM PST). 
-
 * ETS: https://hangouts.google.com/hangouts/_/benespace.org/ets_codesprint
 * Macmillan: https://hangouts.google.com/hangouts/_/benespace.org/macmillan_codesprint
 * CSU-Boulder: https://hangouts.google.com/hangouts/_/benespace.org/csu_codesprint
@@ -18,5 +17,5 @@ For those who will be receiving reimbursement for select travel expenses (this s
 * Please note that the Excel template is not accessible, so if you need assistance, send all your itemized receipts to Demetria in a single email and she will take care of entering them into the Excel template for you
 * An itemized receipt must accompany all pre-approved expenses. We accept scanned and electronic copies, but please include the itemized version when available
 * Email the completed Excel and/or itemized receipts to Demetria with the subject line: "CSUN Code Sprint Reimbursement for [enter name]"
-** For those based in the USA, provide a physical mailing address for us to send the reimbursement check
-** For those based internationally, fill out the following wire form: https://benetech.box.com/s/k9f9r73g3pu7cu75grx5l4xjxzxz4aqt
+* For those based in the USA, provide a physical mailing address for us to send the reimbursement check
+* For those based internationally, fill out the following wire form: https://benetech.box.com/s/k9f9r73g3pu7cu75grx5l4xjxzxz4aqt
