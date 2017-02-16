@@ -16,3 +16,4 @@ This page is meant to spark possible ideas for development during our 2017 CSUN 
 * electronic circuits
 * interactive animations
 * simulations body different activities diabetic normal etc..)
+* EPUB with MathML using CSS hiding
