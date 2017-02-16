@@ -1,4 +1,5 @@
 # Media Release Forms:
+We plan to share our collaborations and discoveries with the broader community through social media and other modes of communication. Please sign the Social Media Release form for Macmillan Learning and Benetech (2 separate forms):
 https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaReleaseForms
 
 # Google Hangouts: 
@@ -11,4 +12,11 @@ Additionally, we would like to request that each remote group to share their pro
 * CSU-Boulder: https://hangouts.google.com/hangouts/_/benespace.org/csu_codesprint
 
 # Reimbursement Process:
-https://github.com/benetech/Accessible-Interactives-Dev/tree/master/ReimbursmentForm
+For those who will be receiving reimbursement for select travel expenses (this should have been discussed with Benetech prior to the event), Demetria Jones (demetriaj@benetech.org) will be handling the reimbursement process for Benetech.
+
+* Pre-approved expenses should be itemized and entered into the following Excel template: https://github.com/benetech/Accessible-Interactives-Dev/tree/master/ReimbursmentForm
+* Please note that the Excel template is not accessible, so if you need assistance, send all your itemized receipts to Demetria in a single email and she will take care of entering them into the Excel template for you
+* An itemized receipt must accompany all pre-approved expenses. We accept scanned and electronic copies, but please include the itemized version when available
+* Email the completed Excel and/or itemized receipts to Demetria with the subject line: "CSUN Code Sprint Reimbursement for [enter name]"
+** For those based in the USA, provide a physical mailing address for us to send the reimbursement check
+** For those based internationally, fill out the following wire form: https://benetech.box.com/s/k9f9r73g3pu7cu75grx5l4xjxzxz4aqt
