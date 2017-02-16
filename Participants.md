@@ -26,7 +26,7 @@
 * Phil Schatz 
 * Kathi Fletcher
 
-# Phet
+# PhET
 * Jesse Greenberg
 * Taliesin Smith (Remote)
 
@@ -34,8 +34,8 @@
 * Jonathan Hung (Remote)
 * Justin Obara (Remote)
 
-# University of CO, Boulder
-* Daren Guinness (PhD student)
+# University of Colorado, Boulder
+* Daren Guinness
 * Annika Muehlbradt 
 
 # Prime Access Consulting
@@ -44,20 +44,20 @@
 # MathJax, Univ. of Birmingham, Progressive Accessibility Solutions
 * Volker Sorge 
 
-# Waisman Center University of Wisconsin - Madison
+# Waisman Center, Univ. of Wisconsin, Madison
 * Ender Tekin 
 
 # Univ. of Colorado, Boulder
-* Derek Riemer (Student)
+* Derek Riemer
 
 # DAISY
 * Marisa Demeglio
 
 # Microsoft 
-* Murry Sergeant
+* Murry Sargent
 
 # Independents
-* Neil Soiffer (Formerly Design Science)
-* Doug Schepers (formerly W3C)
+* Neil Soiffer 
+* Doug Schepers 
 
 
