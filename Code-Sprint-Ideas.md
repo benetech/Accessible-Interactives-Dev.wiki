@@ -1,6 +1,7 @@
 This page is meant to spark possible ideas for development during our 2017 CSUN Accessibility Code-Sprint in San Diego on February 28th.  Feel free to add to this list.
 
 # Possible Ideas for Accessible Interactives
+Some examples provided by Macmillan are available on separate Google doc here: 
 
 * Drag and Drop (Matching / Ordering)
 * specific Drag & Drop example from PhET: Balloons and Static Electricity (https://phet.colorado.edu/en/simulation/balloons) - PhET has implemented a continuous drag and drop solution, but are curious to compare and contrast against a grid-based solution. 
@@ -18,3 +19,7 @@ This page is meant to spark possible ideas for development during our 2017 CSUN 
 * interactive animations
 * simulations body different activities diabetic normal etc..)
 * EPUB with MathML using CSS hiding
+* Malleable STEM Interactives - The idea being that a sim itself can be easily repurposed for other things, interactions, contexts, and modalities. For example: How would we get John Travoltage to work on Kindle (low resolution, poor refresh, etc.)? How could one change John Travoltage or BASE for a different presentation (i.e. glass rod & fur), or cultural context (swap John Travoltage for a different movie star)? Can the Functions sim be repurposed as a calculator for Algebra? The idea is to think of strategies to create reusable rendered components while keeping a consistent data model regardless of presentation.
+* augmented reality - look through a phone at a sim on a computer and provide new/additional layers of information
+* recommendations for standards 
+
