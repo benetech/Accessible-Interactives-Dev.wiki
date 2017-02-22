@@ -2,7 +2,6 @@
 * Amaya Webster
 * Anh Bui
 * Charles LaPierre
-* David Murphy
 * Deanna McCusker
 * George Kerscher
 * Jason Schwab
@@ -17,6 +16,9 @@
 * Jennifer Grant (Remote)
 * Mark Hakkinen
 
+# IBM
+Lisa Seeman
+
 # IDRC
 * Jonathan Hung (Remote)
 * Justin Obara (Remote)
@@ -28,7 +30,6 @@
 # Macmillan
 * Jeff Printy
 * Kelly Lancaster
-* Laura Wind
 * Lou Capezzoli
 * Rachel Comerford
 
