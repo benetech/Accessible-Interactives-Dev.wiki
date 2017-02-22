@@ -1,7 +1,7 @@
 This page is meant to spark possible ideas for development during our 2017 CSUN Accessibility Code-Sprint in San Diego on February 28th.  Feel free to add to this list.
 
 # Possible Ideas for Accessible Interactives
-Some examples provided by Macmillan are available on separate Google doc here: 
+Some examples provided by Macmillan are available on separate Google doc here: https://docs.google.com/document/d/1Osuh7KVCyAvT3jlbaZQyVyT5yqfcfMaa5DsAN9DGubY/edit (this is a closed document; please request to be added to access) 
 
 * Drag and Drop (Matching / Ordering)
 * specific Drag & Drop example from PhET: Balloons and Static Electricity (https://phet.colorado.edu/en/simulation/balloons) - PhET has implemented a continuous drag and drop solution, but are curious to compare and contrast against a grid-based solution. 
