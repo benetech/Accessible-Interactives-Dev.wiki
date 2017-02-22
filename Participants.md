@@ -45,6 +45,7 @@ Lisa Seeman
 * Ross Reedstrom
 
 # PhET
+* Emily Moore (Remote)
 * Jesse Greenberg
 * Taliesin Smith (Remote)
 
