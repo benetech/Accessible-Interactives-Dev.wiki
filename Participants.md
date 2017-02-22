@@ -44,6 +44,9 @@ Lisa Seeman
 * Phil Schatz 
 * Ross Reedstrom
 
+# Pearson
+* Mallory Van Achterberg
+
 # PhET
 * Emily Moore (Remote)
 * Jesse Greenberg
