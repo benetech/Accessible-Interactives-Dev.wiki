@@ -8,7 +8,6 @@ We have arranged a few Google Hangout sessions to allow remote participants to j
 Additionally, we would like to request that each remote group to share their project with us prior to the event, monitor groups members independently, and select a representative to share-out during the demo session (5-6PM PST). 
 * ETS: https://hangouts.google.com/hangouts/_/benespace.org/ets_codesprint
 * Macmillan: https://hangouts.google.com/hangouts/_/benespace.org/macmillan_codesprint
-* CSU-Boulder: https://hangouts.google.com/hangouts/_/benespace.org/csu_codesprint
 
 # Reimbursement Process:
 For those who will be receiving reimbursement for select travel expenses (this should have been discussed with Benetech prior to the event), Demetria Jones (demetriaj@benetech.org) will be handling the reimbursement process for Benetech.
