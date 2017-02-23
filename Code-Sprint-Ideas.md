@@ -21,6 +21,8 @@ Here is another document including some potential ideas: https://docs.google.com
 * interactive animations
 * simulations body different activities diabetic normal etc..)
 * EPUB with MathML using CSS hiding
+* Math Braille output.
+* Generating accessible SVGs - building on recent work with R, exploring other ways to tweak SVG generators to directly produce web accessible SVGs
 * Malleable STEM Interactives - The idea being that a sim itself can be easily repurposed for other things, interactions, contexts, and modalities. For example: How would we get John Travoltage to work on Kindle (low resolution, poor refresh, etc.)? How could one change John Travoltage or BASE for a different presentation (i.e. glass rod & fur), or cultural context (swap John Travoltage for a different movie star)? Can the Functions sim be repurposed as a calculator for Algebra? The idea is to think of strategies to create reusable rendered components while keeping a consistent data model regardless of presentation.
 * augmented reality - look through a phone at a sim on a computer and provide new/additional layers of information
 * recommendations for standards 
