@@ -2,6 +2,10 @@
 We plan to share our collaborations and discoveries with the broader community through social media and other modes of communication. Please sign the Social Media Release form for Macmillan Learning and Benetech (2 separate forms):
 https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaReleaseForms
 
+# Phone Conference Line: 
+Dial-in number: 1-866-210-1669
+Participant code: 8319194#
+
 # Google Hangouts: 
 We have arranged a few Google Hangout sessions to allow remote participants to join us. Email [Amaya](mailto:amayaw@benetech.org) if you would like to be assigned to a specific hangout group.
 
