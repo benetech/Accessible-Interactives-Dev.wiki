@@ -1,3 +1,6 @@
+# Slack 
+https://csuncodesprint2017.slack.com/shared_invite/MTQ2OTI3Mzk1MTM2LTE0ODgzMDQ3NDYtOWQ2YWUyNzg3OQ
+
 # Media Release Forms:
 We plan to share our collaborations and discoveries with the broader community through social media and other modes of communication. Please sign the Social Media Release form for Macmillan Learning and Benetech (2 separate forms):
 https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaReleaseForms
