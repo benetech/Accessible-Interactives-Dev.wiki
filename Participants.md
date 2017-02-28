@@ -57,7 +57,7 @@ Texas Health & Human Services Commission
 
 # Univ. of Colorado, Boulder
 * Annika Muehlbradt 
-* Daren Guinness
+* Darren Guinness
 * Derek Riemer
 
 # Waisman Center, Univ. of Wisconsin, Madison
