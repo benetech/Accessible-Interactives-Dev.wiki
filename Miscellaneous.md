@@ -3,8 +3,9 @@ We plan to share our collaborations and discoveries with the broader community t
 https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaReleaseForms
 
 # Wifi in San Diego
-* Network AER1600-719 or AER1600-5G (password: 44221719)
-* Seasons52 Guest (no password)
+Please don't connect all your devices to the AER network, use the free Seasons 52 to connect your cell phones
+* Network AER1600-719 or AER1600-719-5G (password: 44221719) (10+ MB Down / 10+ MB Up)
+* Seasons52 Guest (no password) (slower network 4MB Down 1 MB Up)
 
 # Phone Conference Line: 
 Dial-in number: 1-866-210-1669
