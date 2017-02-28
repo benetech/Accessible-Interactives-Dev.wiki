@@ -2,6 +2,10 @@
 We plan to share our collaborations and discoveries with the broader community through social media and other modes of communication. Please sign the Social Media Release form for Macmillan Learning and Benetech (2 separate forms):
 https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaReleaseForms
 
+# Wifi in San Diego
+* Network AER1600-719 or AER1600-5G (password: 44221719)
+* Seasons52 Guest (no password)
+
 # Phone Conference Line: 
 Dial-in number: 1-866-210-1669
 Participant code: 8319194#
