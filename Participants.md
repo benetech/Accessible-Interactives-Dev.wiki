@@ -17,7 +17,7 @@
 * Mark Hakkinen
 
 # IBM
-Lisa Seeman
+* Lisa Seeman
 
 # IDRC
 * Jonathan Hung (Remote)
@@ -51,6 +51,9 @@ Lisa Seeman
 
 # Prime Access Consulting
 * Sina Bahram
+
+Texas Health & Human Services Commission
+* Cliff Tyllick
 
 # Univ. of Colorado, Boulder
 * Annika Muehlbradt 
