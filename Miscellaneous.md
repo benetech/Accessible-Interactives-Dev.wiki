@@ -4,8 +4,13 @@ https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MediaRelease
 
 # Wifi in San Diego
 Please don't connect all your devices to the AER network, use the free Seasons 52 to connect your cell phones
-* Network AER1600-719 or AER1600-719-5G (password: 44221719) (10+ MB Down / 10+ MB Up)
+* AER1600-719 or AER1600-719-5G (password: 44221719) (10+ MB Down / 10+ MB Up)
 * Seasons52 Guest (no password) (slower network 4MB Down 1 MB Up)
+
+# Social Media
+* @DIAGRAMC
+* @Benetech
+* #CSUNAT17
 
 # Phone Conference Line: 
 Dial-in number: 1-866-210-1669
@@ -16,7 +21,7 @@ We have arranged a few Google Hangout sessions to allow remote participants to j
 
 Additionally, we would like to request that each remote group to share their project with us prior to the event, monitor groups members independently, and select a representative to share-out during the demo session (5-6PM PST). 
 * ETS: https://hangouts.google.com/hangouts/_/benespace.org/ets_codesprint
-* Macmillan: https://hangouts.google.com/hangouts/_/benespace.org/macmillan_codesprint
+* PhET/IRDC: https://hangouts.google.com/hangouts/_/benespace.org/macmillan_codesprint
 
 # Reimbursement Process:
 For those who will be receiving reimbursement for select travel expenses (this should have been discussed with Benetech prior to the event), Demetria Jones (demetriaj@benetech.org) will be handling the reimbursement process for Benetech.
