@@ -30,7 +30,7 @@ Additionally, we would like to request that each remote group to share their pro
 For those who will be receiving reimbursement for select travel expenses (this should have been discussed with Benetech prior to the event), Demetria Jones (demetriaj@benetech.org) will be handling the reimbursement process for Benetech.
 
 * Pre-approved expenses should be itemized and entered into the following Excel template: https://github.com/benetech/Accessible-Interactives-Dev/tree/master/ReimbursmentForm (you should not need to fill out any details past row 16 in the Excel doc) 
-* Please note that the Excel template is not accessible, so if you need assistance, send all your itemized receipts to Demetria in a single email and she will take care of entering them into the Excel template for you
+* Please note that the Excel template is not accessible, so if you need assistance, send all your itemized receipts (soft copy is fine) to Demetria (demetriaj@benetech.org) in a single email and she will take care of entering them into the Excel template for you
 * An itemized receipt must accompany all pre-approved expenses. We accept scanned and electronic copies, but please include the itemized version when available
 * Email the completed Excel and/or itemized receipts to Demetria with the subject line: "CSUN Code Sprint Reimbursement for [enter name]"
 * For those based in the USA, provide a physical mailing address for us to send the reimbursement check
