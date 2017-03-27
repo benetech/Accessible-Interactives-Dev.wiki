@@ -17,7 +17,7 @@ Here is another document including some potential ideas: https://docs.google.com
 * earth science GIS mapping interactive maps and interactive timelines
 * atom builders
 * electronic circuits
-* interactive animations
+* [Worked On? Priority Utterance Queue?] interactive animations 
 * simulations body different activities diabetic normal etc..)
 * [Worked On] EPUB with MathML using CSS hiding
 * [Worked On] Math Braille output.
