@@ -2,4 +2,6 @@
 
 * HTML Version https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/index.html
 * EPUB Version https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/MathMLWithImageFallback.epub
-* Math TF HTML 1 https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/epub-css-math.html
+* Math TF CSSMath https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/epub-css-math.html
+* Math TF HTMLMath https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/epub-html-math.html
+* Math TF ImageHTML 1 https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/epub-image-math.html
