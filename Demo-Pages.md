@@ -26,3 +26,6 @@
 
 # [COGA](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/inject-coga)
 * [Simplification Demo](https://benetech.github.io/Accessible-Interactives-Dev/inject-coga/sample/sample-page.html)
+
+# [Utterance Queue](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/UtteranceQueue)
+* [Utterance Demo](https://benetech.github.io/Accessible-Interactives-Dev/UtteranceQueue/UtteranceQueueExample.html)
