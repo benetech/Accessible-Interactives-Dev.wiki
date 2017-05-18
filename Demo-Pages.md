@@ -22,4 +22,4 @@
 
 # [Map Interactives](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MapInteractives)
 
-* [Accessible InfoBox Demo](https://benetech.github.io/Accessible-Interactives-Dev/MapInteractives/get_data.py)
+* [Accessible InfoBox Demo](https://benetech.github.io/Accessible-Interactives-Dev/MapInteractives/map-infobox.svg)
