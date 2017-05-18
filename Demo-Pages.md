@@ -9,4 +9,4 @@
 # Drag and Drop
 
 * Categorization https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Categorization/Categorization.html
-* Sortable https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Categorization/sortable.html
+* Sortable https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Sortable/sortable.html
