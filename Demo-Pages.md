@@ -23,3 +23,6 @@
 # [Map Interactives](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MapInteractives)
 
 * [Accessible InfoBox Demo](https://benetech.github.io/Accessible-Interactives-Dev/MapInteractives/map-infobox.svg)
+
+# [COGA](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/inject-coga)
+* [Simplification Demo](https://benetech.github.io/Accessible-Interactives-Dev/inject-coga/sample/sample-page.html)
