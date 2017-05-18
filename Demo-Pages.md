@@ -1,9 +1,14 @@
 # [Math in EPUB](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MathInEPUB) 
 * [HTML Version](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/index.html)
 * [EPUB Version](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/MathMLWithImageFallback.epub)
-* [Math TF CSSMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/epub-css-math.html)
-* [Math TF HTMLMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/epub-html-math.html)
-* [Math TF ImageHTML](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/CodeSprintWork/epub-image-math.html)
+
+* [Web Version: Math TF CSSMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-css/OEBPS/Text/epub-css-math.xhtml)
+* [Web Version: Math TF HTMLMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-html/OEBPS/Text/epub-html-math.xhtml)
+* [Web Version: Math TF ImageHTML](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-image/OEBPS/Text/epub-image-math.xhtml)
+
+* [EPUB Math TF CSSMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-css.epub)
+* [EPUB Math TF HTMLMath](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-html.epub)
+* [EPUB Math TF ImageHTML](https://benetech.github.io/Accessible-Interactives-Dev/MathInEPUB/MathTaskForceWork/mml-image.epub)
 
 # [Drag and Drop](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/Drag%20and%20Drop)
 
