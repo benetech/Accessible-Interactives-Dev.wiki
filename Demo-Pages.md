@@ -19,3 +19,7 @@
 * [Sortable1](https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Sortable1/sortable.html)
 
 # [Math Braille](https://benetech.github.io/Accessible-Interactives-Dev/MathBraille/UnicodeBrailleTableW.docx)
+
+# [Map Interactives](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MapInteractives)
+
+* [Accessible InfoBox Demo](https://benetech.github.io/Accessible-Interactives-Dev/MapInteractives/get_data.py)
