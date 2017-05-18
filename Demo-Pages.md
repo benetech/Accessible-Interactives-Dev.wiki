@@ -18,7 +18,7 @@
 * [Sortable](https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Sortable/sortable.html)
 * [Sortable1](https://benetech.github.io/Accessible-Interactives-Dev/Drag%20and%20Drop/Sortable1/sortable.html)
 
-# [Math Braille]((https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MathBraille)
+# [Math Braille](https://github.com/benetech/Accessible-Interactives-Dev/tree/master/MathBraille)
 
 * [Math Braille Word Doc](https://benetech.github.io/Accessible-Interactives-Dev/MathBraille/UnicodeBrailleTableW.docx)
 
